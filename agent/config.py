@@ -6,7 +6,7 @@ All tuneable parameters live here so the rest of the code stays clean.
 import os
 
 # ── Model ──────────────────────────────────────────────────────────────────
-MODEL = os.getenv("BUG_AGENT_MODEL", "claude-sonnet-4-20250514")
+MODEL = os.getenv("BUG_AGENT_MODEL", "claude-3-7-sonnet-20250219")
 
 # ── Limits ─────────────────────────────────────────────────────────────────
 MAX_TURNS: int = 25            # default max ReAct iterations
