@@ -1,0 +1,27 @@
+# Virtual environments
+env/
+venv/
+.venv/
+
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+
+# pytest
+.pytest_cache/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Environment variables
+.env
+
+# Generated test repo
+test_buggy_repo/
+
+# OS
+.DS_Store
+Thumbs.db
